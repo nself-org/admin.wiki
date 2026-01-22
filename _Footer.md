@@ -1,3 +1,2 @@
-Current Version: 0.0.4-beta
-
-Last Updated: 2025-09-17 22:12:55 UTC
+---
+**Version:** 0.0.5 | **Updated:** 2026-01-22 11:30 UTC | [GitHub](https://github.com/acamarata/nself-admin)

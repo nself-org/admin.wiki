@@ -1,42 +1,38 @@
 ## Navigation
 
-* [Home](Home)
+**[Home](Home)**
 
-### Developer Guide
-* [Architecture](developer/Architecture)
-* [Setup](developer/Setup)
-* [API Reference](developer/API)
-* [Testing](developer/Testing)
-* [Components](developer/Components)
+---
 
-### Contributing
-* [Contributing Guide](contributing/CONTRIBUTING)
-* [Code of Conduct](contributing/CODE_OF_CONDUCT)
-* [Development Workflow](contributing/Workflow)
-* [Pull Request Guide](contributing/Pull-Requests)
+### Getting Started
+* [Quick Start](Quick-Start)
+* [Init Wizard Guide](Init-Wizard-Guide)
+* [Dashboard Overview](Dashboard-Overview)
 
-### API Documentation
-* [REST API](api/Reference)
-* [Authentication](api/Authentication)
-* [WebSocket Events](api/WebSocket)
-* [Error Handling](api/Errors)
+### Core Features
+* [Architecture](Architecture)
+* [Service Configuration](Service-Configuration)
+* [Database Management](Database-Management)
+* [Monitoring](Monitoring)
+* [Build Process](Build-Process)
+
+### Reference
+* [API Reference](API)
+* [Environment Variables](ENVIRONMENT_VARIABLES)
+* [CLI Integration](CLI_INTEGRATION)
 
 ### Deployment
-* [Installation](deployment/Installation)
-* [Docker Setup](deployment/Docker)
-* [Configuration](deployment/Configuration)
-* [Auto-Updates](deployment/Auto-Updates)
-* [Multi-Arch Builds](deployment/Multi-Arch)
-* [CLI Integration](deployment/CLI_Integration)
+* [Production Deployment](Production-Deployment)
+* [Updates](Updates)
+* [CI Setup](CI_SETUP)
 
-### Troubleshooting
-* [Common Issues](troubleshooting/Common-Issues)
-* [Debug Mode](troubleshooting/Debug-Mode)
-* [Logs](troubleshooting/Logs)
+### Help & Support
+* [FAQ](FAQ)
+* [Troubleshooting](TROUBLESHOOTING)
+* [Security](SECURITY)
 
-### Resources
+---
+
+### Meta
 * [Changelog](CHANGELOG)
 * [License](LICENSE)
-* [CLI Integration](CLI_INTEGRATION)
-* [README](README)
-* [Releases](https://github.com/acamarata/nself-admin/releases)
